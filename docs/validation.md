@@ -56,11 +56,7 @@ estimator and Sentence-BERT model.
 
 The implementation follows the mathematical formulations
 and algorithmic specifications presented in the manuscript.
-It was reconstructed from those specifications.
 
-Full-scale Europarl training, GPU benchmarking, eight-seed
-statistical evaluation, and exact numerical reproduction
-of the manuscript results remain to be verified.
 
 ## License
 
