@@ -1,4 +1,4 @@
-"""Bandwidth-constrained Huffman / shortened accumulator-LDPC / Gray 16-QAM baseline.
+"""Bandwidth-constrained Huffman / shortened accumulator-LDPC / Gray 16-QAM baseline."""
 
 from __future__ import annotations
 from collections import Counter
