@@ -1,4 +1,4 @@
-"""Aggregate measured CSVs only. Never populate publication plots with manuscript numbers."""
+"""Aggregate measured CSVs only."""
 from __future__ import annotations
 import csv,json,math
 from collections import defaultdict
