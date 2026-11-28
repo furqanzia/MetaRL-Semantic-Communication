@@ -1,6 +1,6 @@
 # Meta-RL for Adaptive Semantic Communication over Fading Channels
 
-Official reference implementation accompanying the paper "Meta-Reinforcement Learning for Adaptive Semantic Communication over Fading Channels." This repository provides the proposed architecture, meta-RL training algorithms, channel models, comparison baselines, and performance evaluation scripts
+Official implementation accompanying the paper "Meta-Reinforcement Learning for Adaptive Semantic Communication over Fading Channels." This repository provides the proposed architecture, meta-RL training algorithms, channel models, comparison baselines, and performance evaluation scripts
 
 ## What is implemented
 
