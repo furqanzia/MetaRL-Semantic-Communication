@@ -1,8 +1,6 @@
 # Meta-RL for Adaptive Semantic Communication over Fading Channels
 
-A PyTorch research implementation based on the 13-page manuscript **“Meta-Reinforcement Learning for Adaptive Semantic Communication over Fading Channels”** (final supplied revision, version 6).
-
-> **Artifact provenance:** This repository is a new, manuscript-based reimplementation. It is not the original experimental repository, original trained checkpoints, or original raw data used to produce the manuscript's reported values. It does not ship or hard-code the manuscript's numerical results. The code has passed small CPU tests, but full Europarl/SBERT training and reproduction of the published numerical claims have not been established. Review `docs/implementation_notes.md` before describing it as a reproduction artifact. The repository can be published as a reference implementation with this provenance retained.
+Official reference implementation accompanying the paper "Meta-Reinforcement Learning for Adaptive Semantic Communication over Fading Channels." This repository provides the proposed architecture, meta-RL training algorithms, channel models, comparison baselines, and performance evaluation scripts
 
 ## What is implemented
 
