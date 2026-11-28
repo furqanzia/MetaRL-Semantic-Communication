@@ -103,29 +103,42 @@ python -m semcom report --runs runs/paper --out runs/paper/report
 
 Reports include Fig. 2 BLEU-4, Fig. 3 semantic similarity, Fig. 4 adaptation, Fig. 5 CSI robustness, Fig. 6 early/full convergence, Table III generalization, Table IV ablations and Table V per-seed complexity. Means are computed within each independent seed before calculating Student-t 95% confidence intervals across seeds. A single-seed run has no estimated confidence interval. Missing seed coverage is reported, not imputed. 
 
-## Repository map
+## Repository Structure
+
+The repository is organized into modular components for system modeling, training, evaluation, and experimental analysis.
 
 ```
-configs/paper.yaml         Full-size experimental configuration
-configs/smoke.yaml         Small offline integration configuration
-semcom/data.py             Europarl preprocessing / BPE / data manifest
-semcom/channels.py         Fading channels, pilots and imperfect CSI
-semcom/models.py           Semantic transceivers and residual adapters
-semcom/policy.py           Actor–critic, policy gradient, FOMAML/Reptile
-semcom/metrics.py          MINE, BLEU and Sentence-BERT
-semcom/rollout.py          Reference-free forward pass and training reward
-semcom/training.py         Four phases, supervised and matched baselines
-semcom/digital.py          Huffman, LDPC and 16-QAM
-semcom/evaluation.py       Held-out evaluation / online adaptation / timing
-semcom/report.py           Real-result aggregation and plotting
-semcom/cli.py              Command-line interface
-scripts/run_paper.py       Multi-seed, multi-method runner
-scripts/smoke.py           End-to-end offline verification
-scripts/smoke.sh           Shell convenience wrapper
-tests/test_core.py         Unit checks
-docs/implementation_notes.md  Paper-to-code mapping and assumptions
-docs/validation.md         Executed test scope and pre-publication checklist
-.github/workflows/tests.yml  CPU checks on GitHub
+configs/
+  paper.yaml              Full-scale research configuration
+  smoke.yaml              Lightweight functional verification
+
+semcom/
+  data.py                 Europarl preprocessing and BPE tokenization
+  channels.py             Fading channels, pilots, and imperfect CSI
+  models.py               Semantic transceivers and residual adapters
+  policy.py               Actor–critic, FOMAML, and Reptile algorithms
+  metrics.py              MINE, BLEU, and Sentence-BERT metrics
+  rollout.py              Trajectory generation and reward computation
+  training.py             Training algorithms and baseline methods
+  digital.py              Huffman coding, LDPC, and 16-QAM
+  evaluation.py           Performance evaluation and online adaptation
+  report.py               Results aggregation and visualization
+  cli.py                  Command-line interface
+
+scripts/
+  run_paper.py            Multi-seed experimental execution
+  smoke.py                End-to-end functional verification
+  smoke.sh                Automated verification script
+
+tests/
+  test_core.py            Core component unit tests
+
+docs/
+  implementation_notes.md System architecture and implementation details
+  validation.md           Validation and experimental reproducibility
+
+.github/
+  workflows/tests.yml     Automated continuous integration tests
 ```
 
 ## Citation and License
