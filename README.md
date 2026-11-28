@@ -128,6 +128,14 @@ docs/validation.md         Executed test scope and pre-publication checklist
 .github/workflows/tests.yml  CPU checks on GitHub
 ```
 
-## Citation and license
+## Citation and License
 
-If using this code, cite the manuscript when its final citation becomes available. Manuscript authors: Muhammad Furqan Zia, Messaoud Ahmed Ouameur, Miloud Bagaa, Sinem Coleri, Adlen Ksentini, and Daniel Massicotte. This listing identifies the referenced manuscript, not verified authorship of this new repository. No DOI or journal acceptance is asserted. Obtain the necessary author/institutional approvals and choose a license before public release; this package does not grant rights to redistribute Europarl, pretrained third-party models or unpublished original research artifacts.
+If you use this code in your research, please cite the accompanying manuscript:
+
+**Title:** Meta-Reinforcement Learning for Adaptive Semantic Communication over Fading Channels
+
+**Authors:** Muhammad Furqan Zia, Messaoud Ahmed Ouameur, Miloud Bagaa, Sinem Coleri, Adlen Ksentini, and Daniel Massicotte.
+
+The final bibliographic citation and DOI will be provided upon publication.
+
+This reference implementation is released under the MIT License. See the LICENSE file for details. Third-party datasets and pretrained models remain subject to their respective licenses and usage terms.
