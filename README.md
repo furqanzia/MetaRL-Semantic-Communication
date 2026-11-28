@@ -134,7 +134,7 @@ tests/
   test_core.py            Core component unit tests
 
 docs/
-  implementation_notes.md System architecture and implementation details
+  Implementation_Details.md System architecture and implementation details
   validation.md           Validation and experimental reproducibility
 
 .github/
