@@ -1,4 +1,4 @@
-"""Run selected experiments, with explicit seeds and actual-result-only reporting."""
+
 from __future__ import annotations
 import argparse,sys
 from pathlib import Path
