@@ -1,5 +1,4 @@
 """Bandwidth-constrained Huffman / shortened accumulator-LDPC / Gray 16-QAM baseline.
-The code construction is a documented reconstruction choice, not an original paper artifact.
 """
 from __future__ import annotations
 from collections import Counter
