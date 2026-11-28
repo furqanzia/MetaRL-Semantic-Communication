@@ -1,0 +1,85 @@
+# Values from final manuscript Table II, plus reconstruction defaults documented in docs/implementation_notes.md.
+mode: research
+model:
+  vocab_size: 30000
+  min_tokens: 4
+  max_tokens: 30
+  embedding_dim: 256
+  d_model: 128
+  n_heads: 8
+  layers: 3
+  ff_dim: 512
+  adapter_dim: 32
+  channel_hidden: 256
+  data_symbols: 16
+  pilots: 2
+  dropout: 0.1
+  lstm_hidden: 128
+  lstm_layers: 2
+policy:
+  hidden: 128
+  gain_max: 0.5
+  discount: 0.99
+  horizon: 10
+  actor_lr: 0.0003
+  critic_lr: 0.001
+  outer_actor_lr: 0.0001
+  outer_critic_lr: 0.0001
+  grad_clip: 1.0
+mi:
+  hidden: 256
+  batch: 128
+  init_steps: 5000
+  lr: 0.0001
+  regularization: 0.01
+  epsilon: 1.0e-8
+reward:
+  weights: [0.4, 0.3, 0.3]
+  sentence_model: sentence-transformers/all-MiniLM-L6-v2
+  metric_backend: sbert
+  embedding_batch: 64
+channel:
+  warm_snr_db: [0, 18]
+  train_snr_db: [0, 4]
+  rician_k_db: [0, 6]
+  rho: [0.7, 0.95]
+  train_csi_variance: [0, 0.01]
+training:
+  warm_steps: 30000
+  joint_steps: 20000
+  supervised_batch: 128
+  joint_trajectories: 13
+  meta_iterations: 800
+  tasks: 5
+  inner_steps: 3
+  support_trajectories: 4
+  query_trajectories: 4
+  transceiver_lr: 0.0001
+  weight_decay: 0.01
+  state_calibration_samples: 4096
+  fixed_baseline_steps: 50000
+  log_every: 100
+  validation_every: 25
+  checkpoint_every: 100
+  validation_sentences: 128
+  validation_tasks: 2
+  torch_threads: 2
+evaluation:
+  snrs: [-3, 0, 3, 6, 9, 12, 15, 18]
+  id_snrs: [0, 3]
+  ood_m: [0.7, 1.5, 3]
+  csi_variances: [0, 0.01, 0.05, 0.10]
+  csi_snr: 3
+  online_updates: [0, 1, 3, 5]
+  feedback_trajectories: 4
+  tasks_per_condition: 4
+  sentences_per_task: 128
+  nominal_csi_variance: 0
+  deterministic_policy: false
+  timing_warmup: 100
+  timing_repeats: 1000
+  adaptation_timing_repeats: 20
+  ldpc_rates: [0.25, 0.5, 0.75]
+  ldpc_iterations: 20
+  ldpc_seed: 1234
+seeds: [42, 43, 44, 45, 46, 47, 48, 49]

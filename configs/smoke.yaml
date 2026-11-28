@@ -1,0 +1,55 @@
+# Tiny CPU-only integration test. Never use these metrics as paper results.
+base: paper.yaml
+mode: smoke
+model:
+  vocab_size: 96
+  min_tokens: 2
+  max_tokens: 12
+  embedding_dim: 16
+  d_model: 16
+  n_heads: 2
+  layers: 1
+  ff_dim: 32
+  adapter_dim: 4
+  channel_hidden: 16
+  dropout: 0.0
+  lstm_hidden: 8
+  lstm_layers: 1
+policy:
+  hidden: 16
+  horizon: 2
+mi:
+  hidden: 16
+  batch: 4
+  init_steps: 1
+reward:
+  metric_backend: smoke_token_overlap
+training:
+  warm_steps: 1
+  joint_steps: 1
+  supervised_batch: 4
+  joint_trajectories: 2
+  meta_iterations: 1
+  tasks: 2
+  inner_steps: 1
+  support_trajectories: 2
+  query_trajectories: 2
+  state_calibration_samples: 8
+  fixed_baseline_steps: 1
+  log_every: 1
+  validation_every: 1
+  checkpoint_every: 1
+  validation_sentences: 4
+  validation_tasks: 1
+evaluation:
+  snrs: [0, 3]
+  ood_m: [1.5]
+  csi_variances: [0, 0.10]
+  online_updates: [0, 1]
+  feedback_trajectories: 2
+  tasks_per_condition: 1
+  sentences_per_task: 4
+  timing_warmup: 1
+  timing_repeats: 2
+  adaptation_timing_repeats: 1
+seeds: [42]

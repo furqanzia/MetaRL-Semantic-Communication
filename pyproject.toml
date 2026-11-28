@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "metarl-semcom"
+version = "0.1.0"
+description = "Manuscript-based reference implementation of Meta-RL semantic communication"
+requires-python = ">=3.10"
+dependencies = ["torch>=2.2,<3", "numpy>=1.24,<3", "scipy>=1.10,<2", "PyYAML>=6,<7", "sentencepiece>=0.2,<1", "nltk>=3.8,<4", "matplotlib>=3.7,<4"]
+
+[project.optional-dependencies]
+semantic = ["sentence-transformers>=3,<6"]
+dev = ["pytest>=7,<9"]
+
+[project.scripts]
+semcom = "semcom.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["semcom*"]
