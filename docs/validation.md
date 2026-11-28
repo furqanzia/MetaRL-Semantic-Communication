@@ -52,9 +52,6 @@ The current implementation contains:
 These counts exclude the separate mutual information
 estimator and Sentence-BERT model.
 
-The difference from the manuscript's reported 12.86 million
-parameters remains to be reconciled.
-
 ## Experimental Reproducibility
 
 The implementation follows the mathematical formulations
