@@ -1,9 +1,11 @@
 
 ## Implementation Overview
 
-This repository provides the official implementation of the proposed Meta-RL framework for adaptive semantic communication over fading channels. It includes the system architecture, training algorithms, channel configurations, baseline implementations, and performance evaluation procedures.
+# Validation and Reproducibility
 
-The implementation follows the manuscript's mathematical formulations and algorithmic specifications, with configurable settings as described in the paper.
+This repository contains the final official reference implementation (v1.0.0) accompanying the manuscript “Meta-Reinforcement Learning for Adaptive Semantic Communication over Fading Channels.”
+
+The implementation includes the proposed framework, training algorithms, baseline methods, ablation studies, and performance evaluation procedures. Software functionality has been verified through unit testing and end-to-end execution. Full-scale numerical reproducibility remains to be verified.
 
 ## Paper-defined configuration
 
