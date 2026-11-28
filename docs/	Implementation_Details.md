@@ -57,8 +57,6 @@ Research config retains the 30k BPE vocabulary, 4–30 token length, three Trans
 
 ## Baseline references
 
-The baseline code is a comparable implementation, not an exact reproduction of the cited authors' repositories.
-
 - H. Xie et al., “Deep Learning Enabled Semantic Communication Systems,” IEEE TSP, 2021 (DeepSC and transfer-learning motivation).
 - A. Nichol et al., “On First-Order Meta-Learning Algorithms,” 2018, arXiv:1803.02999 (Reptile).
 - C. Finn et al., “Model-Agnostic Meta-Learning for Fast Adaptation of Deep Networks,” ICML 2017 (first-order approximation).
