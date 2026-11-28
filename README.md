@@ -101,7 +101,7 @@ Aggregate or replot existing runs:
 python -m semcom report --runs runs/paper --out runs/paper/report
 ```
 
-Reports include Fig. 2 BLEU-4, Fig. 3 semantic similarity, Fig. 4 adaptation, Fig. 5 CSI robustness, Fig. 6 early/full convergence, Table III generalization, Table IV ablations and Table V per-seed complexity. Means are computed within each independent seed before calculating Student-t 95% confidence intervals across seeds. A single-seed run has no estimated confidence interval. Missing seed coverage is reported, not imputed. Verify all settings, coverage and numerical outputs before incorporating them into a manuscript.
+Reports include Fig. 2 BLEU-4, Fig. 3 semantic similarity, Fig. 4 adaptation, Fig. 5 CSI robustness, Fig. 6 early/full convergence, Table III generalization, Table IV ablations and Table V per-seed complexity. Means are computed within each independent seed before calculating Student-t 95% confidence intervals across seeds. A single-seed run has no estimated confidence interval. Missing seed coverage is reported, not imputed. 
 
 ## Repository map
 
