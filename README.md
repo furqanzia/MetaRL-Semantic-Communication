@@ -12,7 +12,7 @@ Official implementation accompanying the paper "Meta-Reinforcement Learning for 
 - Six baselines: RL-NoMeta, Reptile-RL, DeepSC-style, Transfer-SemCom, neural JSCC (LSTM), and bandwidth-constrained Huffman–LDPC/16-QAM.
 - No-meta, no-adapter, no-MI reward, no-similarity reward, BLEU-only, and inner-step sensitivity ablations.
 - ID and SNR-shift tests, channel OOD tests, online adaptation, imperfect CSI, convergence, parameter counts, partial profiler FLOP estimates, measured timing, and confidence intervals.
-- Scripts that produce Figures 2–6 and CSV equivalents of Tables III–V from newly computed data only.
+- Scripts that produce Figures 2–6 and CSV equivalents of Tables III–V .
 
 ## 1. Install
 
