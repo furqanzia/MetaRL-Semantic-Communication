@@ -53,7 +53,7 @@ Research config retains the 30k BPE vocabulary, 4–30 token length, three Trans
 | Ablations | No-MI removes reward MI, not CE regularizer; No-Sim removes semantic reward; remaining weights renormalized proportionally. No-Adapter removes residual modules at training and inference. No-Meta uses pooled algorithm. Inner-1/5 hold outer iterations fixed, so interaction budgets change and must be disclosed. |
 | Complexity | Report actual model, policy, MINE counts separately, not the Table V target values. SBERT is a separate reward/scoring model. PyTorch profiler FLOPs cover only supported ops and may undercount attention. Timing: batch 1, 100 warmups, 1000 runs, synchronized; full online adaptation includes reconstruction/reward/gradient, update-only excludes reconstruction/reward for policy methods. Feedback transmission is not included. Report hardware/versions/precision. |
 
-The choices above include settings proposed in the preceding manuscript-editing conversation but omitted from the submitted PDF. They remain configurable and must be cross-checked against the original experiments. The actor and critic counts are directly testable; the complete transceiver count is architecture-dependent and should not be forced to match Table V. All numeric evaluation results are produced by executing the code, not by inserting values from the paper.
+
 
 ## Baseline references
 
