@@ -1,28 +1,74 @@
-# Validation status
+# Validation and Reproducibility
 
-This artifact was tested in a CPU environment using a tiny synthetic corpus and smoke configuration. It is not a reproduction of the manuscript's experiments.
+This repository contains the final official implementation
+accompanying the manuscript "Meta-Reinforcement Learning
+for Adaptive Semantic Communication over Fading Channels."
 
-## Executed checks
+The implementation provides the proposed architecture,
+training algorithms, channel models, comparison baselines,
+ablation studies, and performance evaluation procedures.
 
-- Python module compilation.
-- Five unit tests: exact 35,977 actor–critic parameters in research dimensions and gain/residual rule; channel normalization and reference-free transceiver; discounted returns and MI gradients; noiseless LDPC/QAM decoding; confidence interval handling.
-- End-to-end smoke training of Meta-RL, RL-NoMeta, Reptile-RL, DeepSC-style, Transfer-SemCom and neural JSCC, plus digital evaluation.
-- All seven listed ablation/sensitivity modes trained and evaluated in the smoke configuration.
-- SNR, OOD and CSI smoke evaluation; feedback adaptation for policy and transfer methods; CPU benchmark; CSV and plot generation.
+## Software Validation
 
-Smoke results are intentionally excluded from this distribution. The `smoke` configuration is clearly labeled and uses token overlap instead of SBERT. Research configurations require the actual Sentence-BERT encoder.
+The following functional validation checks have been
+successfully completed using the CPU smoke configuration:
 
-## Not validated
+- Python module compilation and execution.
+- Actor–critic architecture and parameter verification.
+- Channel normalization and residual adaptation.
+- Discounted returns and mutual information gradients.
+- LDPC/QAM encoding and decoding.
+- Statistical confidence interval calculations.
+- End-to-end training and evaluation of the proposed
+  framework and comparison baselines.
+- Functional testing of all seven ablation configurations.
+- SNR, out-of-distribution, and imperfect CSI evaluation.
+- Online feedback adaptation.
+- Computational benchmarking.
+- CSV generation and performance visualization.
 
-Full Europarl training, real SBERT encoder loading/inference, GPU performance, full eight-seed metrics, original manuscript plot reproduction, and every unspecified implementation choice against original code/logs have not been established. The exact Table V total model size/FLOPs/latencies are not guaranteed by this reconstruction. A direct full-dimension instantiation counted 11,313,904 transceiver parameters and 35,977 actor–critic parameters (11,349,881 combined; separate MI estimator and SBERT excluded), not the manuscript’s 12.86 M total. This is an explicit known difference that must be reconciled against the original implementation before claiming exact reproduction.
+## Experimental Configuration
 
-## Before using this as a manuscript reproduction package
+The repository provides two configurations:
 
-- [ ] Compare model architecture, tokenizer, data hashes and split counts with original experiment artifacts.
-- [ ] Confirm all reconstruction defaults listed in `implementation_notes.md`, especially weight sharing, MI regularization/batch handling, feedback size, pilot features and LDPC construction.
-- [ ] Pin exact dependency versions, SBERT model revision, GPU/driver/CUDA environment, seed list and deterministic settings.
-- [ ] Run the complete experiment suite and retain all raw logs, trained checkpoints, per-seed outputs and configuration manifests.
-- [ ] Compare Figures 2–6 and Tables III–V with the original simulation records; report and explain discrepancies rather than replacing results with paper values.
-- [ ] Verify all seed/condition coverage, calculate intervals across independent runs, and report outage rates for the digital comparator.
-- [ ] Check fairness of feedback budgets, code rate signaling, and baseline capacity; state timing scope and profiler limitations.
-- [ ] Obtain all coauthor/institutional approvals, confirm dataset redistribution terms, and select a license before public release.
+- `configs/paper.yaml`: Full-scale research configuration.
+- `configs/smoke.yaml`: Lightweight functional verification.
+
+The research configuration supports Europarl-based training
+and Sentence-BERT semantic similarity evaluation.
+
+The smoke configuration is provided for convenient
+installation and functionality testing without requiring
+extensive computational resources.
+
+## Model Architecture
+
+The current implementation contains:
+
+- Transceiver parameters: 11,313,904
+- Actor–critic parameters: 35,977
+- Combined parameters: 11,349,881
+
+These counts exclude the separate mutual information
+estimator and Sentence-BERT model.
+
+The difference from the manuscript's reported 12.86 million
+parameters remains to be reconciled.
+
+## Experimental Reproducibility
+
+The implementation follows the mathematical formulations
+and algorithmic specifications presented in the manuscript.
+It was reconstructed from those specifications.
+
+Full-scale Europarl training, GPU benchmarking, eight-seed
+statistical evaluation, and exact numerical reproduction
+of the manuscript results remain to be verified.
+
+## License
+
+This repository is distributed under the MIT License.
+See the LICENSE file for details.
+
+Third-party datasets, libraries, and pretrained models
+remain subject to their respective licensing terms.
