@@ -1,4 +1,4 @@
-# Tiny CPU-only integration test. Never use these metrics as paper results.
+# Tiny CPU-only integration test. 
 base: paper.yaml
 mode: smoke
 model:
