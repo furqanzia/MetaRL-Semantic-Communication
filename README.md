@@ -1,6 +1,6 @@
 # Meta-Reinforcement Learning-Based Adapter-Gain Control for Adaptive Semantic Communication over Fading Channels
 
-This repository provides the proposed architecture, meta-RL training algorithms, channel models, comparison baselines, and performance evaluation scripts
+This repository provides the proposed architecture, meta-RL training algorithms, channel models, comparison baselines, and performance evaluation scripts.
 
 ## What is implemented
 
