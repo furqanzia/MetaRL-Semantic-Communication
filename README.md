@@ -145,9 +145,9 @@ docs/
 
 If you use this code in your research, please cite the accompanying manuscript:
 
-**Title:** Meta-Reinforcement Learning for Adaptive Semantic Communication over Fading Channels
+**Title:** Meta-Reinforcement Learning-Based Adapter-Gain Control for Adaptive Semantic Communication over Fading Channels.
 
-**Authors:** Muhammad Furqan Zia, Messaoud Ahmed Ouameur, Miloud Bagaa, Sinem Coleri, Adlen Ksentini, and Daniel Massicotte.
+**Author:** Muhammad Furqan Zia
 
 The final bibliographic citation and DOI will be provided upon publication.
 
